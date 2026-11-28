@@ -1,8 +1,8 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "required": true,
   "discord_url": "https://discord.gg/UDD4RkE8Y",
   "message": "UPDATE !",
-  "download_url": "https://github.com/mostaphamr/waterdo-update/releases/download/v1.7.1/WaterDo-1.7.1-Setup.exe",
-  "sha256": "c77ac6f4898d2c038c45e773fa74872d46521f0c4006a502dc32ed0119ae8a05"
+  "download_url": "https://github.com/mostaphamr/waterdo-update/releases/download/v1.7.2/WaterDo-1.7.2-Setup.exe",
+  "sha256": "046870c03f352c4e07a4b137654aeb04e5da6278c5b94ae9fcfbdcc155aa1d73"
 }
