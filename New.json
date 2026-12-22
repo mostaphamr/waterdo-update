@@ -1,8 +1,9 @@
 {
-  "version": "1.7.2",
-  "required": true,
+  "version": "2.0.0",
+  "required": false,
   "discord_url": "https://discord.gg/UDD4RkE8Y",
-  "message": "UPDATE !",
-  "download_url": "https://github.com/mostaphamr/waterdo-update/releases/download/v1.7.2/WaterDo-1.7.2-Setup.exe",
-  "sha256": "046870c03f352c4e07a4b137654aeb04e5da6278c5b94ae9fcfbdcc155aa1d73"
+  "message": "WaterDo 2.0 is out!",
+  "notes": "WaterDo 2.0.0 - 100% native Rust + egui rewrite.",
+  "download_url": "https://github.com/mostaphamr/waterdo-update/releases/download/v2.0.0/WaterDo-2.0.0-Setup.exe",
+  "sha256": "eee86d91bd54c69244b5a61fb26121c97cf7f796bdf5d0eda3aa1d4a7774a276"
 }
