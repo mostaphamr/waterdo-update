@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "required": false,
   "discord_url": "https://discord.gg/UDD4RkE8Y",
-  "message": "WaterDo 2.0 is out!",
-  "notes": "WaterDo 2.0.0 - 100% native Rust + egui rewrite.",
-  "download_url": "https://github.com/mostaphamr/waterdo-update/releases/download/v2.0.0/WaterDo-2.0.0-Setup.exe",
-  "sha256": "eee86d91bd54c69244b5a61fb26121c97cf7f796bdf5d0eda3aa1d4a7774a276"
+  "message": "WaterDo 2.0.1 is out!",
+  "notes": "WaterDo 2.0.1 - character hotkeys, team presets, diagnostics, tray shortcuts and settings backup.",
+  "download_url": "https://github.com/mostaphamr/waterdo-update/releases/download/v2.0.1/WaterDo-2.0.1-Setup.exe",
+  "sha256": "567c638e123f933ccdac9129250465a3c09d04e3ef2273462faed9ecb41e37aa"
 }
